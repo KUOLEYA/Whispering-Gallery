@@ -1,0 +1,22 @@
+{
+  "name": "zyx02",
+  "version": "1.0.0",
+  "description": "Whispering Gallery - Web3 Social Relay Game",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run script/DeployWhisperGallery.s.sol",
+    "deploy:testnet": "hardhat run script/DeployWhisperGallery.s.sol --network sepolia"
+  },
+  "keywords": ["web3", "nft", "whisper", "relay", "game"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.15"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6"
+  }
+}

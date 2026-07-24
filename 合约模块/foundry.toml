@@ -1,0 +1,11 @@
+[profile.default]
+src = "contracts"
+out = "out"
+test = "contracts/test"
+remappings = [
+    "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+    "forge-std/=lib/forge-std/"
+]
+optimizer = true
+optimizer_runs = 200
+libs = ["node_modules", "lib"]
